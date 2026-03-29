@@ -1,0 +1,128 @@
+# api.py
+
+from fastapi import FastAPI
+
+# -------- Fetchers --------
+from fetchers.wallet_fetcher import fetch_wallet_transfers, fetch_token_transfers
+
+# -------- Features --------
+from features.wallet_features import extract_wallet_features
+
+# -------- Detectors --------
+from detectors.contract_detector import is_contract
+from detectors.token_stats import analyze_token_scam_patterns
+from detectors.uniswap_pair_detector import get_uniswap_v2_pair
+from detectors.dex_monitor import analyze_lp_behavior
+
+# -------- Risk --------
+from risk.risk_engine import wallet_risk_assessment, token_risk_assessment
+from risk.risk_aggregation import aggregate_final_risk
+
+
+app = FastAPI()
+
+
+@app.get("/")
+def home():
+    return {"status": "Ledger Nexus API running"}
+
+
+@app.get("/analyze/{address}")
+def analyze(address: str):
+
+    response = {"address": address}
+
+    # ==========================
+    # ADDRESS TYPE
+    # ==========================
+    try:
+        contract_flag = is_contract(address)
+        response["address_type"] = "contract" if contract_flag else "wallet"
+    except Exception as e:
+        response["address_type"] = "unknown"
+        response["address_type_error"] = str(e)
+        contract_flag = False
+
+    wallet_risk = None
+    token_risk = None
+    dex_risk = None
+
+    # ==========================
+    # WALLET AML ANALYSIS
+    # ==========================
+    try:
+        wallet_txs = fetch_wallet_transfers(address)
+
+        if wallet_txs:
+            features = extract_wallet_features(address, wallet_txs)
+            wallet_risk = wallet_risk_assessment(features)
+
+            response["wallet_analysis"] = {
+                "tx_count": len(wallet_txs),
+                "features": features,
+                "risk": wallet_risk
+            }
+        else:
+            response["wallet_analysis"] = {
+                "tx_count": 0,
+                "note": "No recent wallet transfers found"
+            }
+
+    except Exception as e:
+        response["wallet_analysis"] = {"error": str(e)}
+
+    # ==========================
+    # TOKEN + DEX ANALYSIS
+    # ==========================
+    if contract_flag:
+
+        try:
+            token_txs = fetch_token_transfers(address)
+
+            scam_result = analyze_token_scam_patterns(
+                transfers=token_txs,
+                creator_address=None
+            )
+
+            token_risk = token_risk_assessment(scam_result)
+
+            pair_address = get_uniswap_v2_pair(address)
+
+            if pair_address:
+                dex_risk = analyze_lp_behavior(pair_address)
+            else:
+                dex_risk = {"note": "No Uniswap V2 pair found"}
+
+            response["token_contract_analysis"] = {
+                "token_tx_count": len(token_txs),
+                "pair_address": pair_address,
+                "scam_signals": scam_result,
+                "token_risk": token_risk,
+                "dex_lp_monitor": dex_risk
+            }
+
+        except Exception as e:
+            response["token_contract_analysis"] = {"error": str(e)}
+
+    else:
+        response["token_contract_analysis"] = {
+            "note": "Address is not a contract"
+        }
+
+    # ==========================
+    # FINAL AGGREGATED RISK
+    # ==========================
+    try:
+        final = aggregate_final_risk(
+            wallet_risk=wallet_risk,
+            token_risk=token_risk,
+            dex_risk=dex_risk,
+            rug_actor=None
+        )
+
+        response["final_assessment"] = final
+
+    except Exception as e:
+        response["final_assessment"] = {"error": str(e)}
+
+    return response
