@@ -1,0 +1,111 @@
+wallet_address,fan_in,burst,drain,repeated_receiver,risk_score,risk_label,entity_type,entity_name,final_verdict,risk_reason
+0xdac17f958d2ee523a2206206994597c13d831ec7,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0x881d40237659c251811cec9c364ef91dc08d300c,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x0000000000000068f116a894984e2db1123eb395,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0xfbd4cdb413e45a52e2c8312f670e9ce67e794c37,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0xa1abfa21f80ecf401bd41365adbb6fef6fefdf09,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x458c2a06ba8dc3def078513ad98e9da8ced39e02,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0x03f34be1bf910116595db1b11e9d1b2ca5d59659,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x5e1f62dac767b0491e3ce72469c217365d5b48cc,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0xe592427a0aece92de3edee1f18e0157c05861564,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x66a9893cc07d91d95644aedd05d03f95e1dba8af,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0x0000000000001ff3684f28c67538d4d072c22734,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x391e7c679d29bd940d63be94ad22a25d25b5a604,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0x0000000071727de22e5e9d8baf0edac6f37da032,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0x2671d084b900750f4d12566d272a03a2208b0c4b,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0x0d9a1ca7bc756ae009672db626cde3c9bef583ef,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x05cdb1526f6e224e02919a4c018d9784ea25eb3d,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x981b79553942d4aebc220d8392a836f87545769a,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0x86c0cc7574ba35f6a4658528d137d80b86e8a961,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0x3328f7f4a1d1c57c35df56bbf0c9dcafca309c49,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x7a250d5630b4cf539739df2c5dacb4c659f2488d,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0x111111125421ca6dc452d289314280a0f8842a65,True,True,False,False,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0x3b4d794a66304f130a4db8f2551b0070dfcf5ca7,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x6b175474e89094c44da98b954eedeac495271d0f,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0xd01607c3c5ecaba394d8be377a08590149325722,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x1111111254eeb25477b68fb85ed929f73a960582,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x68b3465833fb72a70ecdf485e0e4c7bd8665fc45,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0xb685760ebd368a891f27ae547391f4e2a289895b,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0xa5ea28c216e24168c1610ede3c6200a23d3ef3ef,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0xd122b4481eb158c73d88ff93fc11c59ec3782005,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0xbee3211ab312a8d065c4fef0247448e17a8da000,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0xbbbfd134e9b44bfb5123898ba36b01de7ab93d98,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x307576dd4f73f91bb8c4a2edb762938e8e067d31,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0xeff6cb8b614999d130e537751ee99724d01aa167,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x6aba0315493b7e6989041c91181337b662fb1b90,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x51c72848c68a965f66fa7a88855f9f7784502a7f,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x514910771af9ca656af840dff83e8264ecf986ca,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x5c7bcd6e7de5423a257d81b442095a1a6ced35c5,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x45804880de22913dafe09f4980848ece6ecbaf78,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x0439e60f02a8900a951603950d8d4527f400c3f1,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x28c6c06298d514db089934071355e5743bf21d60,True,True,False,True,40,Mild,Unknown,Unknown,Mild,Fan-in with burst activity
+0x4dc26fc5854e7648a064a4abd590bbe71724c277,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x1ab4973a48dc892cd9971ece8e01dcc7688f8f23,True,False,False,False,30,Mild,Exchange,Bitget,Mild,Fan-in pattern detected
+0xd0e132c73c9425072aab9256d63aa14d798d063a,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x25f8087ead173b73d6e8b84329989a8eea16cf73,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0xa26148ae51fa8e787df319c04137602cc018b521,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0xf683f48dd2920c0aedd88ff068e5bfaaef83540a,True,False,False,False,30,Mild,Unknown,Unknown,Mild,Fan-in pattern detected
+0x409e3cb0e9610ac58330ecc8ab7c04b4d2ce8634,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0x0eda343d220bd110072e176a3225d5e9657f56f2,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0x5b43453fce04b92e190f391a83136bfbecedefd1,False,True,False,True,40,Mild,Unknown,Unknown,Mild,Burst activity with repeated receiver pattern
+0x4838b106fce9647bdf1e7877bf73ce8b0bad5f97,False,True,False,True,40,Mild,Unknown,Unknown,Mild,Burst activity with repeated receiver pattern
+0x3ff8ec39276edae66646d35a384691ff6d29f540,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0x7830c87c02e56aff27fa8ab1241711331fa86f43,False,True,False,True,40,Mild,Unknown,Unknown,Mild,Burst activity with repeated receiver pattern
+0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0xb5be918f7412ab7358064e0cfca78c03e53645bf,False,True,False,True,40,Mild,Unknown,Unknown,Mild,Burst activity with repeated receiver pattern
+0x29469395eaf6f95920e59f858042f0e28d98a20b,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0x458a34440ba720c3054177483f33e4b000000000,False,True,False,True,40,Mild,Unknown,Unknown,Mild,Burst activity with repeated receiver pattern
+0x1ae0e997216f7a354eda202b5cb3352b9dafadff,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0xa22f1ac02b5fc04f2e355c30aebfd82a7465b250,False,True,False,True,40,Mild,Unknown,Unknown,Mild,Burst activity with repeated receiver pattern
+0xe73d53e3a982ab2750a0b76f9012e18b256cc243,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0x9642b23ed1e01df1092b92641051881a322f5d4e,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0x5bd7d0c02f19db2fbc87870a6bab4cd335722187,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0x56eddb7aa87536c09ccc2793473599fd21a8b17f,False,True,False,True,40,Mild,Unknown,Unknown,Mild,Burst activity with repeated receiver pattern
+0xdfd5293d8e347dfe59e90efd55b2956a1343963d,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0xc2d91c36d117d2fc950b784b403590f69ac4d3fa,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0x66b5132ed12bb36b528282ca872f96e1b3049eba,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0x21a31ee1afc51d94c2efccaa2092ad1028285549,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0xe6b17eea8c0aac1c970a904fa21595b12e044433,False,True,False,True,40,Mild,Unknown,Unknown,Mild,Burst activity with repeated receiver pattern
+0xaf0d6103447b73d7d25181835555da539ffb8d1b,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0xbb2f33f73ccc2c74e3fb9bb8eb75241ac15337e0,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0xa6f91669ecbf451900dc293c40ff95335c1d95fb,False,True,False,True,40,Mild,Unknown,Unknown,Mild,Burst activity with repeated receiver pattern
+0xddaef92fa7888eb8a8a684f72f5e8e9ee6045490,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0x51c03a791e0f22d66f17eda5a897c108d5cf7ce7,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0x264bd8291fae1d75db2c5f573b07faa6715997b5,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0x78ece34a421e21bab6cc35640a776e36ca1051c0,False,True,False,True,40,Mild,Unknown,Unknown,Mild,Burst activity with repeated receiver pattern
+0xe803178b48a0e560c2b19f3b3d4e504f79d229ce,False,True,False,False,30,Mild,Unknown,Unknown,Mild,Burst activity detected
+0xd0ea23901e4889eb42747cb889a5f8a2c5251acb,False,True,False,True,40,Mild,Unknown,Unknown,Mild,Burst activity with repeated receiver pattern
+0x0c01549f0f70b8e2f519dd2132dd9700faec83ed,False,False,True,False,60,Suspect,Unknown,Unknown,Suspect,Fund drain detected
+0x4b9e0419d421284dae5af4dace44bebc51d98546,False,False,True,False,60,Suspect,Unknown,Unknown,Suspect,Fund drain detected
+0xe7759b01ed335203671b0eb260eb82df9325fb70,False,False,True,False,60,Suspect,Unknown,Unknown,Suspect,Fund drain detected
+0xae4c4651e7b90c920323eb20c386bf2ec7b7587d,False,False,True,False,60,Suspect,Unknown,Unknown,Suspect,Fund drain detected
+0x8580d53d613603cccca7d606e791b3ad7fe22139,False,False,True,False,60,Suspect,Unknown,Unknown,Suspect,Fund drain detected
+0x9c98c0018a0637c3cf43d9357910d623cb2bcd53,False,False,True,False,60,Suspect,Unknown,Unknown,Suspect,Fund drain detected
+0x04737a75e7dd513bbb069223a0ca211c893ed268,False,False,True,False,60,Suspect,Unknown,Unknown,Suspect,Fund drain detected
+0xdfaa75323fb721e5f29d43859390f62cc4b600b8,False,False,True,False,60,Suspect,Unknown,Unknown,Suspect,Fund drain detected
+0x914ac516f0c766a34596cf36069e3a2c7465d6ec,False,False,True,False,60,Suspect,Unknown,Unknown,Suspect,Fund drain detected
+0x5babe600b9fcd5fb7b66c0611bf4896d967b23a1,False,False,True,False,60,Suspect,Unknown,Unknown,Suspect,Fund drain detected
+0xe0d6ef93a7489cf496f7bd0807d275e90f04bb30,False,False,True,False,60,Suspect,Unknown,Unknown,Suspect,Fund drain detected
+0x717ba4b8e27963c0eadcb932ba6f58e8917f1a05,False,False,True,False,60,Suspect,Unknown,Unknown,Suspect,Fund drain detected
+0x5c13949f13414c103b559c4a6f3fde2b508996b2,False,False,True,False,60,Suspect,Unknown,Unknown,Suspect,Fund drain detected
+0xdd3d72c53ff982ff59853da71158bf1538b3ceee,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0x559432e18b281731c054cd703d4b49872be4ed53,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0x974caa59e49682cda0ad2bbe82983419a2ecc400,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0xcd531ae9efcce479654c4926dec5f6209531ca7b,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0xc8a5849a02ad01b572a0108aebf5a0d27777a552,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0x1259d53e741946a988ccbf44b21add935b3d1691,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0x5050f69a9786f081509234f1a7f4684b5e5b76c9,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0x26571c3c5e0b37d06b2a958d93bf8b012b475c16,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0x708b89a2896ab7a9e5511c86c592d2b0cfe76091,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0x39f6a6c85d39d5abad8a398310c52e7c374f2ba3,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0xe0274bec14f3345d4940dbe2b9ddfe7630c02a2b,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0xe62152fa33522d189b6ee5f3a426f98805f104e8,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0xdf899a960ad64c2ddcb59ebf0a30c2104841cd53,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0x9696f59e4d72e237be84ffd425dcad154bf96976,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0x05ff6964d21e5dae3b1010d5ae0465b3c450f381,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
+0x18e296053cbdf986196903e889b7dca7a73882f6,False,False,False,True,30,Mild,Unknown,Unknown,Mild,Repeated receiver pattern detected
